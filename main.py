@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Tip: If you open the fridge three times, the leftovers do not "
-    "respawn; they just judge you harder."
+    "Tip: Buy toilet paper before you need it; future you is already "
+    "seated and cannot help."
 )
 
 
